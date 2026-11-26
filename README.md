@@ -39,7 +39,7 @@
   **Early stage products, mobile/web apps, or developer tools**
 
 - I’m looking for help with  
-  **Testing strategies, QA automation, and reliability practices for real-world apps**
+  **Testing strategies, QA automation, and reliability practices for real world apps**
 
 - All of my projects are available at **[Github](https://github.com/abhie2005)**
 
